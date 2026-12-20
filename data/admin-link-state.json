@@ -1,0 +1,14 @@
+{
+  "maintenance": {
+    "enabled": false,
+    "message": "تم توقيف التطبيق للصيانة وشكراً",
+    "updatedAt": 1797241386277
+  },
+  "redirect": {
+    "enabled": false,
+    "targetUrl": "",
+    "message": "يتوفر تحديث جديد للتطبيق — اضغط للانتقال إلى النسخة المحدثة",
+    "autoRedirect": false,
+    "updatedAt": 1797612300068
+  }
+}
